@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:gravity="center"
+    android:padding="24dp"
+    android:background="#96BBE0">
+
+    <TextView
+        android:id="@+id/textPendiente"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Tu solicitud de registro está pendiente de aprobación.\n\nPor favor, espera a que un administrador la revise."
+        android:textAlignment="center"
+        android:textColor="#000000"
+        android:textSize="18sp"
+        android:padding="16dp" />
+
+    <Button
+        android:id="@+id/btncerrar"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Cerrar sesion"
+        android:layout_marginTop="16dp"
+        android:background="@android:color/holo_red_dark"
+        android:textColor="@android:color/white" />
+
+</LinearLayout>

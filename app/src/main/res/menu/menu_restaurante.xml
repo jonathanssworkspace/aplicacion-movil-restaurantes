@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto">
+    <item
+        android:id="@+id/op1"
+        android:title="Inicio"
+        />
+
+    <item
+        android:id="@+id/op2"
+        android:title="Ajustes"
+        />
+
+    <item
+        android:id="@+id/op3"
+        android:title="Agregar meseros"
+        />
+
+    <item
+        android:id="@+id/op4"
+        android:title="Gestion de meseros"
+        />
+
+    <item
+        android:id="@+id/op5"
+        android:title="Reservas"
+        />
+
+    <item
+        android:id="@+id/op6"
+        android:title="cerrar sesion"
+        app:showAsAction="always"
+        android:icon="@drawable/baseline_output_24"
+        />
+</menu>

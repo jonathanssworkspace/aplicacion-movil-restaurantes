@@ -1,0 +1,84 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:padding="16dp"
+    android:background="#96BBE0">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical">
+
+        <EditText
+            android:id="@+id/input_tiempo_estimado"
+            android:hint="Tiempo estimado (min)"
+            android:inputType="number"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content" />
+
+        <EditText
+            android:id="@+id/input_numero_mesas"
+            android:hint="Número de mesas"
+            android:inputType="number"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content" />
+
+        <EditText
+            android:id="@+id/input_capacidad_mesa"
+            android:hint="Capacidad por mesa"
+            android:inputType="number"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content" />
+
+        <TextView
+            android:id="@+id/text_hora_apertura"
+            android:text="Selecciona hora de apertura"
+            android:padding="12dp"
+            android:background="#D3D3D3"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content" />
+
+        <TextView
+            android:id="@+id/text_hora_cierre"
+            android:text="Selecciona hora de cierre"
+            android:padding="12dp"
+            android:background="#D3D3D3"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content" />
+
+        <Spinner
+            android:id="@+id/spinner_tipo_comida"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:entries="@array/tipo_comida_array" />
+
+        <Spinner
+            android:id="@+id/spinner_tipo_horario"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:entries="@array/tipo_horario_array" />
+
+        <EditText
+            android:id="@+id/input_citas_totales"
+            android:hint="Citas totales por día"
+            android:inputType="number"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content" />
+
+        <Button
+            android:id="@+id/btn_seleccionar_fotos"
+            android:text="Seleccionar fotos (JPG)"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content" />
+
+        <Button
+            android:id="@+id/btn_registrar"
+            android:text="Registrar Información"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:background="#2fafa3"
+            android:textColor="#FFF"
+            android:layout_marginTop="12dp"/>
+    </LinearLayout>
+</ScrollView>

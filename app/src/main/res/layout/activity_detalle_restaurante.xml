@@ -1,0 +1,131 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#96BBE0">
+
+    <LinearLayout
+        android:orientation="vertical"
+        android:layout_width="match_parent"
+        android:layout_height="700dp"
+        android:padding="16dp">
+
+        <include
+            android:id="@+id/toolbar"
+            layout="@layout/toolbar"/>
+
+        <ImageView
+            android:id="@+id/imagenRestaurante"
+            android:layout_width="match_parent"
+            android:layout_height="200dp"
+            android:scaleType="centerCrop"
+            android:contentDescription="Imagen del Restaurante" />
+
+        <TextView
+            android:id="@+id/nombreRestaurante"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Nombre Restaurante"
+            android:textSize="24sp"
+            android:textStyle="bold"
+            android:layout_marginTop="16dp"/>
+
+        <TextView
+            android:id="@+id/tipoComida"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Tipo de comida"
+            android:textSize="18sp"
+            android:layout_marginTop="8dp"/>
+
+        <TextView
+            android:id="@+id/direccionRestaurante"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Dirección"
+            android:textSize="16sp"
+            android:layout_marginTop="8dp"/>
+
+        <TextView
+            android:id="@+id/horarioRestaurante"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Horario"
+            android:textSize="16sp"
+            android:layout_marginTop="8dp"/>
+
+        <TextView
+            android:id="@+id/promedioCalificacion"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Promedio de calificación"
+            android:textSize="16sp"
+            android:layout_marginTop="8dp"/>
+
+        <Button
+            android:id="@+id/reservar"
+            android:layout_width="150dp"
+            android:layout_height="50dp"
+            android:backgroundTint="#28a745"
+            android:text="Reservar"
+            android:padding="12dp"
+            android:layout_marginLeft="100dp"/>
+        <fragment
+            android:id="@+id/mapaRestaurante"
+            android:name="com.google.android.gms.maps.SupportMapFragment"
+            android:layout_width="match_parent"
+            android:layout_height="200dp" />
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Deja tu comentario:"
+            android:textSize="18sp"
+            android:layout_marginTop="16dp" />
+
+        <EditText
+            android:id="@+id/etComentario"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="Escribe tu comentario"
+            android:inputType="textMultiLine"
+            android:lines="3"
+            android:gravity="top"
+            android:background="@android:drawable/edit_text" />
+
+        <RatingBar
+            android:id="@+id/ratingBar"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:numStars="5"
+            android:stepSize="1"
+            android:layout_marginTop="8dp" />
+
+        <Button
+            android:id="@+id/btnEnviarComentario"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Enviar comentario"
+            android:layout_marginTop="8dp" />
+
+        <androidx.recyclerview.widget.RecyclerView
+            android:id="@+id/recyclerComentarios"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="8dp"/>
+
+        <LinearLayout
+            android:id="@+id/listaComentarios"
+            android:layout_width="match_parent"
+            android:layout_height="195dp"
+            android:layout_marginTop="8dp"
+            android:orientation="vertical" />
+        <Button
+            android:id="@+id/volver"
+            android:layout_width="100dp"
+            android:layout_height="50dp"
+            android:text="volver"/>
+
+    </LinearLayout>
+</ScrollView>

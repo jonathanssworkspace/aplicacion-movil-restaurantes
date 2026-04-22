@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#96BBE0"
+    android:orientation="vertical"
+    android:padding="24dp">
+
+    <include
+        android:id="@+id/toolbar"
+        layout="@layout/toolbar"/>
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Panel de Mesero"
+        android:textSize="24sp"
+        android:textColor="#fff"
+        android:layout_gravity="center"
+        android:paddingBottom="20dp" />
+
+    <EditText
+        android:id="@+id/editCodigoReserva"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:hint="Código de Reserva"
+        android:background="@android:drawable/editbox_background"
+        android:padding="12dp" />
+
+    <Button
+        android:id="@+id/btnConfirmarReserva"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Confirmar Reserva"
+        android:background="#2c3e50"
+        android:textColor="#fff"
+        android:layout_marginTop="20dp"
+        android:padding="12dp" />
+</LinearLayout>

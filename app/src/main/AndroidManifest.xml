@@ -1,0 +1,80 @@
+<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools">
+
+    <!-- Permisos necesarios -->
+    <uses-permission android:name="android.permission.INTERNET" />
+    <uses-permission android:name="android.permission.ACCESS_FINE_LOCATION" />
+    <uses-permission android:name="android.permission.ACCESS_COARSE_LOCATION" />
+    <uses-permission android:name="android.permission.ACCESS_NOTIFICATION_POLICY"/>
+    <uses-permission android:name="android.permission.POST_NOTIFICATIONS" />
+
+
+    <application
+        android:allowBackup="true"
+        android:dataExtractionRules="@xml/data_extraction_rules"
+        android:fullBackupContent="@xml/backup_rules"
+        android:icon="@drawable/logo"
+        android:label="@string/app_name"
+        android:roundIcon="@drawable/logo"
+        android:supportsRtl="true"
+        android:theme="@style/Theme.AppCompat.Light.NoActionBar"
+        android:networkSecurityConfig="@xml/network_security"
+        tools:targetApi="31">
+
+        <!-- Clave de API de Google para Maps -->
+        <meta-data
+            android:name="com.google.android.geo.API_KEY"
+            android:value="AIzaSyAKlrRu9uF_-wcXG5bDKHTadxTGGaJBx78" />
+
+        <!-- Actividades -->
+        <activity
+            android:name=".InicioSesion"
+            android:exported="true"
+            android:label="@string/app_name"
+            android:theme="@style/Theme.AppCompat.Light.NoActionBar">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+        </activity>
+
+        <activity android:name=".MainActivity" android:exported="true">
+            <intent-filter>
+                <action android:name="android.intent.action.VIEW" />
+                <category android:name="android.intent.category.DEFAULT" />
+                <category android:name="android.intent.category.BROWSABLE" />
+                <data android:scheme="bistrobooker" android:host="pago_exitoso" />
+            </intent-filter>
+        </activity>
+        <activity android:name=".NewUser" android:exported="false" />
+        <activity android:name=".DetalleRestauranteActivity" android:exported="false" />
+        <activity android:name=".Reservar" android:exported="false" />
+        <activity android:name=".Pago" android:exported="false"/>
+        <activity android:name=".Reservas" android:exported="false" />
+        <activity android:name=".Bloqueo" android:exported="false" />
+        <activity android:name=".RestauranteActivity" android:exported="false" />
+        <activity android:name=".InicioRestaurante" android:exported="false" />
+        <activity android:name=".RestauranteAjustes" android:exported="false" />
+        <activity android:name=".RestauranteAgregarM" android:exported="false" />
+        <activity android:name=".RestauranteGestionM" android:exported="false" />
+        <activity android:name=".RestauranteReservas" android:exported="false" />
+        <activity android:name=".RegisterRestaurantActivity" android:exported="false" />
+        <activity android:name=".RegisterRestaurantFase2" android:exported="false" />
+        <activity android:name=".MeseroActivity" android:exported="false" />
+        <activity android:name=".ReservasM" android:exported="false" />
+        <activity android:name=".SolicitudesActivity" android:exported="false" />
+        <activity android:name=".DetalleRestauranteActivityA" android:exported="false" />
+        <activity android:name=".ReportedCommentsActivity" android:exported="false" />
+        <activity android:name=".SearchResultsActivity" android:exported="false" />
+        <activity android:name=".Pendiente" android:exported="false" />
+
+
+
+
+        <!-- Servicio de PayPal -->
+        <service android:name="com.paypal.android.sdk.payments.PayPalService">
+        </service>
+
+    </application>
+
+</manifest>

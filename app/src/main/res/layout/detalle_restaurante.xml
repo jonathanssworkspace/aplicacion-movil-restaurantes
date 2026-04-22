@@ -1,0 +1,101 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#96BBE0">
+
+    <LinearLayout
+        android:orientation="vertical"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:padding="16dp">
+
+        <include
+            android:id="@+id/toolbar"
+            layout="@layout/toolbar"/>
+
+        <TextView
+            android:id="@+id/tvNombre"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Nombre del Restaurante"
+            android:textSize="20sp"
+            android:textStyle="bold"
+            android:layout_marginBottom="8dp"/>
+
+        <TextView
+            android:id="@+id/tvDireccion"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Dirección"
+            android:layout_marginBottom="4dp"/>
+
+        <TextView
+            android:id="@+id/tvCorreo"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Correo electrónico"
+            android:layout_marginBottom="4dp"/>
+
+        <TextView
+            android:id="@+id/tvDescripcion"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Descripción"
+            android:layout_marginBottom="4dp"/>
+
+        <TextView
+            android:id="@+id/tvTipoComida"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Tipo de comida"
+            android:layout_marginBottom="4dp"/>
+
+        <TextView
+            android:id="@+id/tvComentarios"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Comentarios"
+            android:layout_marginBottom="12dp"/>
+<LinearLayout
+    android:layout_width="match_parent"
+    android:layout_height="50dp"
+    android:orientation="horizontal">
+        <Button
+            android:id="@+id/btnVerDocumento"
+            android:layout_width="200dp"
+            android:layout_height="wrap_content"
+            android:text="Documento 1"
+            android:backgroundTint="@android:color/holo_blue_dark"
+            android:textColor="#FFFFFF"
+            android:layout_marginTop="12dp"/>
+
+        <Button
+            android:id="@+id/btnOtroDocumento"
+            android:layout_width="200dp"
+            android:layout_height="wrap_content"
+            android:text="Documento 2"
+            android:backgroundTint="@android:color/holo_orange_dark"
+            android:textColor="#FFFFFF"
+            android:layout_marginTop="12dp"/>
+</LinearLayout>
+        <Button
+            android:id="@+id/btnAprobar"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Aprobar"
+            android:backgroundTint="@android:color/holo_green_dark"
+            android:textColor="#FFFFFF"
+            android:layout_marginTop="10dp"/>
+
+        <Button
+            android:id="@+id/btnRechazar"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Rechazar"
+            android:backgroundTint="@android:color/holo_red_dark"
+            android:textColor="#FFFFFF"
+            android:layout_marginTop="8dp"/>
+
+    </LinearLayout>
+</ScrollView>

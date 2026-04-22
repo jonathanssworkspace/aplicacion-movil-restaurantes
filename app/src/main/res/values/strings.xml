@@ -1,0 +1,20 @@
+<resources>
+    <string name="app_name">BistroBooker</string>
+
+    <string-array name="tipo_comida_array">
+        <item>Italiana</item>
+        <item>Mexicana</item>
+        <item>Japonesa</item>
+        <item>China</item>
+        <item>Mediterranea</item>
+        <item>Vegetariana</item>
+    </string-array>
+
+    <string-array name="tipo_horario_array">
+        <item>Desayuno</item>
+        <item>Comida</item>
+        <item>Cena</item>
+        <item>Todo el día</item>
+    </string-array>
+
+</resources>
